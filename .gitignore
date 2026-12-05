@@ -1,0 +1,9 @@
+# Local automation, runtime state, exports, and raw PDFs/originals
+state/
+exports/
+originals/
+automation/
+scripts/
+__pycache__/
+*.pyc
+.DS_Store
